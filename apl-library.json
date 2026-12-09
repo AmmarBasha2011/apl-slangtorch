@@ -1,20 +1,20 @@
 {
-  "name": "slangtorch",
-  "package": "slangtorch",
-  "version": "1.0.0",
-  "title": "مكتبة slangtorch — مكتبة slangtorch للغة APL للغة APL",
-  "description": "مكتبة slangtorch للغة APL. كلمات عربية للغة APL تلف حزمة slangtorch.",
-  "entry": "slangtorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "slangtorch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "slangtorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-slangtorch"
+ "name": "slangtorch",
+ "package": "slangtorch",
+ "version": "1.0.0",
+ "title": "مكتبة slangtorch للغة APL",
+ "description": "مكتبة slangtorch للغة APL. كلمات عربية للغة APL تلف حزمة slangtorch.",
+ "entry": "slangtorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "slangtorch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "slangtorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-slangtorch"
 }
