@@ -3,7 +3,7 @@
  "package": "slangtorch",
  "version": "1.0.0",
  "title": "مكتبة slangtorch للغة APL",
- "description": "مكتبة slangtorch للغة APL. كلمات عربية للغة APL تلف حزمة slangtorch.",
+ "description": "تشغيل وحدات Slang داخل PyTorch بأسماء عربية: التجميع والكاش.",
  "entry": "slangtorch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
